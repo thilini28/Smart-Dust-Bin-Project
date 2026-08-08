@@ -53,6 +53,10 @@ The Smart Dust Bin can be used in:
 
 The system helps reduce overflowing garbage, improves environmental hygiene, reduces the need for manual checking, and supports more efficient waste collection.
 
+## 🖥️ Sample Output
+
+![Smart Dust Bin Sample Output](sample-output.jpeg)
+
 ## 📌 Project Status
 
 **Completed Prototype / Academic Project**
