@@ -55,7 +55,7 @@ The system helps reduce overflowing garbage, improves environmental hygiene, red
 
 ## 🖥️ Sample Output
 
-<img src="sample-output.jpg" alt="Smart Dust Bin Sample Output" width="500">
+<img src="sample-output.jpeg" alt="Smart Dust Bin Sample Output" width="300">
 
 ## 📌 Project Status
 
